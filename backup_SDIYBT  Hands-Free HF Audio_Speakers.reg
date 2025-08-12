@@ -1,0 +1,5 @@
+Windows Registry Editor Version 5.00
+
+[HKEY_LOCAL_MACHINE\HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\MMDevices\Audio\Render\{30242336-9a7c-49ca-83b1-24acbe4adb54}\FxProperties]
+"{d04e05a6-594b-4fb6-a80d-01af5eed7d1d},7"="{889C03C8-ABAD-4004-BF0A-BC7BB825E166}"
+

@@ -1,0 +1,41 @@
+LoudnessCorrection: State 1 ReferenceLevel -24 ReferenceOffset 28 Attenuation 1.0
+Convolution: t
+Filter Settings file/on
+
+Room EQ V5,01
+Dated: 29.02.2012 20:04:50
+# Include: t
+
+Filter: ON LSC Fc 20000 Hz Gain 17.1 dB Q 3.8624
+Stage: pre-mix post-mix
+# 
+Notes:Simple bass boost
+
+
+No measurement
+# Filter: ON LP Fc 20000 Hz
+# Filter: ON LPQ Fc 15813.6 Hz Q 1.559
+# Channel: ALL
+Preamp: 2.1 dB
+LoudnessCorrection: State 1 ReferenceLevel -19 ReferenceOffset 7 Attenuation 1.0
+# Convolution: 
+Filter  3: OFF None   
+Filter  4: OFF None   
+Filter  5: OFF None   
+Filter  6: OFF None   
+Filter  7: OFF None   
+Filter  8: OFF None   
+Filter  9: OFF None   
+Filter 10: OFF None   
+Filter 11: OFF None   
+Filter 12: OFF None   
+Filter 13: OFF None   
+Filter 14: OFF None   
+Filter 15: OFF None   
+Filter 16: OFF None   
+Filter 17: OFF None   
+Filter 18: OFF None   
+Filter 19: OFF None   
+Filter 20: OFF None   
+
+# VSTPlugin: Library Library
